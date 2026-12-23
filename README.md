@@ -13,6 +13,10 @@ versions with MenuQC do.
    <img src="http://img.youtube.com/vi/_XyKIiCnfoo/maxresdefault.jpg" alt="Watch the video" width="70%" border="10" />
 </div>
 
+## Try it now
+
+Latest release is found under [Releases](https://github.com/qw-ctf/menuslop/releases), place it in any of `ezquake/`, `id1/`, or `qw/` directories.
+
 ## Prompt
 
 Crude one-shot slop while adding MenuQC to ezQuake. Took about 2-3 hours of iterations between implementor and art critic until it reached the final result.
