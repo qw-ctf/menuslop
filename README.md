@@ -6,6 +6,21 @@ fonts in `fonts/`), the pictures and the sounds. A build packs everything into
 one file, `menu.pk3`. The client must support MenuQC, as FTE and ezQuake
 versions with MenuQC do.
 
+## Demo
+
+<div align="center">
+  <a href="http://www.youtube.com/watch?feature=player_embedded&v=_XyKIiCnfoo" target="_blank">
+   <img src="http://img.youtube.com/vi/_XyKIiCnfoo/maxresdefault.jpg" alt="Watch the video" width="70%" border="10" />
+</div>
+
+## Prompt
+
+Crude one-shot slop while adding MenuQC to ezQuake. Took about 2-3 hours of iterations between implementor and art critic until it reached the final result.
+
+> _"Spawn a subagent that creates a new version of the current menuqc menu.dat demo with similar functionality but with zero ties to the original aesthetics. Make it really modern, animating styles on hover, animated transitions between views, really beautiful graphics, beautiful fonts etc. First target FTE, then we'll make sure it works in ezQuake. Think Overwatch 2 style, very polished, very artsy, pair the plan with a very picky art critic subagent."_
+
+What's referred to as _"the current menuqc menu.dat"_ here is the fairly original looking menuqc in [SoftWorld](https://github.com/dsvensson/SoftWorld). While a clear slop appearance, it does showcase various style aspects expected in a modern UI and with some human artistic guidance it might actually turn into something good, but that's out of scope here.
+
 ## Prerequisites
 
 - A POSIX shell. On Windows, use Git Bash.
