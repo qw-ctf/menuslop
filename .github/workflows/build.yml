@@ -1,8 +1,12 @@
 name: Build
 
 on:
+  # branches only: a new release also pushes its tag, and would build twice
   push:
+    branches: ["**"]
   pull_request:
+  release:
+    types: [published]
   workflow_dispatch:
 
 permissions:
@@ -49,3 +53,23 @@ jobs:
           path: build/menu.pk3
           archive: false
           if-no-files-found: error
+
+  release:
+    if: github.event_name == 'release'
+    needs: build
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          name: menu.pk3
+          # a pk3 is a zip, and is to stay one
+          skip-decompress: true
+
+      - name: Attach menu.pk3 to the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: gh release upload "$TAG" menu.pk3 --clobber
