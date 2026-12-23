@@ -15,7 +15,7 @@ versions with MenuQC do.
 
 ## Try it now
 
-Latest release is found under [Releases](https://github.com/qw-ctf/menuslop/releases), place it in any of `ezquake/`, `id1/`, or `qw/` directories.
+Latest release is found under [Releases](https://github.com/qw-ctf/menuslop/releases), place `menu.pk3` in any of `ezquake/`, `id1/`, or `qw/` directories.
 
 ## Prompt
 
