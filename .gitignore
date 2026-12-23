@@ -1,0 +1,10 @@
+/build/
+/build.local
+/fonts/inst/
+/qc/menu.dat
+/qc/menu.lno
+/qc/fontdata.qc
+/qc/artdata.qc
+/qc/probe.qc
+*.log
+__pycache__/

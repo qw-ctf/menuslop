@@ -1,0 +1,5 @@
+# 11.3 draws the pictures as newer versions do; 9.5 fails on the cursor
+Pillow>=11.3
+numpy>=1.19.3
+# older versions deform the slanted display font
+fonttools>=4.56
