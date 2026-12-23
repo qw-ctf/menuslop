@@ -6,7 +6,7 @@ fonts in `fonts/`), the pictures and the sounds. A build packs everything into
 one file, `menu.pk3`. The client must support MenuQC, as FTE and ezQuake
 versions with MenuQC do.
 
-## Demo
+## Video
 
 <div align="center">
   <a href="http://www.youtube.com/watch?feature=player_embedded&v=_XyKIiCnfoo" target="_blank">
